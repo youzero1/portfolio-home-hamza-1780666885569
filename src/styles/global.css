@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7b1c2e;
+  --color-primary-light: #a52840;
+  --color-cream: #f0ebe0;
+  --color-cream-dark: #e8e0d0;
+  --color-text-dark: #2d1a1a;
+  --color-text-muted: #6b5555;
+  --font-playfair: 'Playfair Display', serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  margin: 0;
+  padding: 0;
+}
+
+.font-playfair {
+  font-family: var(--font-playfair);
+}
+
+.nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #c084fc;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #c084fc, #818cf8, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-divider {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #c084fc, #818cf8);
+  border-radius: 2px;
+  margin: 0 auto 1.5rem;
+}
+
+.skill-bar {
+  height: 8px;
+  border-radius: 4px;
+  background: #2d2d4e;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #c084fc, #818cf8);
+  transition: width 1s ease;
+}
+
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c084fc, #818cf8);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.invitation-card {
+  background-color: #f0ebe0;
+  font-family: var(--font-inter);
+}
